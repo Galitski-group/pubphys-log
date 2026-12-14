@@ -59,7 +59,7 @@
   },
   "log": {
     "leaf_index": "0",
-    "tree_size": "3918",
+    "tree_size": "3919",
     "proof": [
       "58836c86c2734abdaa4ffe8a0ad6421e437f9216e017f56c8fb45df2667715bc",
       "dca9f634ec0f9ec4393b267aa5f2eb1aad7e8f47e3c43d419ca03dcbe9e251db",
@@ -72,9 +72,9 @@
       "1da5c96b3985187a1efdf51c7989e95be747ec96b1a693805f379a3be63f556d",
       "163bc19e4d81543929a9858fd69dec06a5e93908e5f6ba4d891e7a5e0a43c278",
       "ec3fa24572dee1df200ec665f3e3244d925b199f0f84e225b820c3b66bd7b094",
-      "c0077f8bb85c8e37c5a0cb4c0311ed53ad50a004664c10739042babd1dc1cd01"
+      "43ab5cb5a4ce63711412daed58958fdacda1975a23bd6cd0fa698730ce4b15c3"
     ],
-    "checkpoint": "pubphys.com/log/v1\n3918\nJY4DFldVwW0Z3pkZDtW5JAlicpX1g4CMcEK43z+f81Y=\n\n— pubphys.com/log/v1 JFPwICUXFdCdcUPpGue7+hcOkyhvX8G+ddo/LSq3lCWNsHXl37SP/PTTGl+t2WLtfP19gcZ/DfqE+PHfZ5lQYX1MgA8=\n",
+    "checkpoint": "pubphys.com/log/v1\n3919\nNDxCBySC3XSJTMSuD7aDf1Z4Km4wkrNn3okAaarWx10=\n\n— pubphys.com/log/v1 JFPwIKPpzffN9hQl0iVOJRItuzntxDi6q3dfA60+gbs6fNu3rHexjzNX97s+ZoONs8dSLBjM2/wG+SYz2j8KlxSXPQY=\n",
     "promise": null
   },
   "orcid_key_evidence": [],
