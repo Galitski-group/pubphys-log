@@ -1,0 +1,94 @@
+{
+  "schema": "pubphys.bundle/1",
+  "record": {
+    "author": {
+      "account_ref": null,
+      "orcid": null
+    },
+    "builds_on": [],
+    "content_schema": "pubphys.content.jwks/1",
+    "content_sha256": "6b1c284488cacf1dfd917117a5650e05e1d018d260330bce59177223821f984d",
+    "created": "2027-01-01T07:20:00Z",
+    "files": [
+      {
+        "id": "jwks",
+        "media_type": "application/json",
+        "name": "jwks.json",
+        "sha256": "a4ddde846cf841da53894ae205877d85f3353fb839063a895cff5b6ed60faab9",
+        "size": "458"
+      }
+    ],
+    "origin": {
+      "assisted_by": [],
+      "kind": "platform"
+    },
+    "parents": [],
+    "salt": "130752e9643ed5fd19983da16ce318570be066a6c397e678ba306964a8a50985",
+    "schema": "pubphys.record/2",
+    "site": "pubphys.com",
+    "target": null,
+    "type": "jwks"
+  },
+  "content": {
+    "captures": [
+      "https://web.archive.org/web/20270101062057/https://orcid.org/oauth/jwks"
+    ],
+    "jwks_file_id": "jwks",
+    "url": "https://orcid.org/oauth/jwks"
+  },
+  "content_withheld": "false",
+  "files": [
+    {
+      "id": "jwks",
+      "data": "eyJrZXlzIjpbeyJrdHkiOiJSU0EiLCJlIjoiQVFBQiIsInVzZSI6InNpZyIsImtpZCI6InByb2R1Y3Rpb24tb3JjaWQtb3JnLTdoZG1kc3dhcm9zZzNnanVqbzhhZ3d0YXpna3Axb2pzIiwibiI6Imp4VEludEE3WXZkZm5Za0xTTjR3a19fRTJ6Zl93YmIwU1ZfSExIRnZoNmE5RU5WUkQxX3JISzBFaWpsQnppa2ItMXJnRFFpaEpFVGNnQkxzTW9aVlFxR2o4ZkRVVXV4blZIc3VHYXZfYmY0MVBBN0VfNThIWEtQckIyQzBjT040MWY3SzNvOVRTdEtwVkpPU1hCclJXVVJtTlE2NHFuU1NyeW4xbkN4TXpYcGF3N1ZVbzQwOW9oeWJidk42bmd4Vnk0UVIyTkNDN0ZyMFFWZHRhcHhEN3pkbHd4NmxFd0dlbXVxc19vRzVvRHRyUnVSZ2VPSG1ScHMyUjZnRzVvYy1KcVZNclZSdjZGOWg0amEzVWd4Q0RCUWpPVlQxQkZQV21NSG5IQ3NWWUxxYmJYa1pVZnZQMnNPMWRKaVlkX3pyUWhpLUZ0TnRoOXFyTEx2M2drZ3R3USJ9XX0"
+    }
+  ],
+  "attested": {
+    "attestation": {
+      "batch": null,
+      "client_id": null,
+      "id_token_sha256": null,
+      "kind": "platform"
+    },
+    "record_hash": "4a60fc3a4241984b64e42b5c9ae10a12e8de1dc5ac7b795fa018a68864f7580f",
+    "schema": "pubphys.attested/1"
+  },
+  "id_token": null,
+  "id_token_withheld": "false",
+  "envelope": {
+    "attested_hash": "a844693a0179814d3a12a225f194e02cf764a3f5ba8bd4147956cf601de7245b",
+    "platform_signature": {
+      "key_id": "c6afc19b31429869751f06879c75cd64ea92654423d15b44be775bf1310a60da",
+      "sig": "7Mhq9lErLPLRuhKLt20_Evb3frDBRj_-xDXMbhxfTJoWtJgMxUHaO4gbTC0y1gglHG9IIPNromMzHgx6kNhGBQ"
+    },
+    "schema": "pubphys.envelope/1"
+  },
+  "ots": {
+    "attested": [
+      "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC_ieLohOiSlAEIqERpOgF5gU06EqIl8ZTgLPdko_W6i9QUeVbPYB3nJFvwIN9fbsOhiUJBB7f-LXILQLg4-778sJT0EnPxZruKrdW4CP_wCCMuQXjzAXoXCPAgyNBLqqULPA5g5XjRUu4dNqNZsxJKcPT01_ML1zIr1B0I8BDTbq82hV3Mvqso5Hlm76K5CPEgnHcvfzZ8k7BOFWK80X3lj05K-D6L_v8hrEFycTg4XbgI8SAnrXkFKwS4x7MdIsXJQo-qLkiLuBbi-xzODSbqpMoCHgjwICQdcKjYrbbygc837p3K_VqllUJia4cTBBIllJ1aFLTdCPEEazdTofAIctmR0DprFoIAg9_jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ_AIm5qy0_W8qDgI8BAcBJYefeFyYhXgJrqa0uhsCPAgPpVrcNh49Aqeo41RPEK__fhyDS7zB7f3_mbFNYhNhysI8SBcTUpta7NT6UTZw-wjpBKME30tYEC2ZM9679J7X4y1JQjwIAyKbB7kBqTzd9hZjHn0uvt4LQ4E5o5nWikb1FJ1ywaRCPEEazdTovAIVXFVbbL3OkYAg9_jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc"
+    ],
+    "envelope": [
+      "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC_ieLohOiSlAEI319uw6GJQkEHt_4tcgtAuDj7vvywlPQSc_Fmu4qt1bjxIKhEaToBeYFNOhKiJfGU4Cz3ZKP1uovUFHlWz2Ad5yRbCP_wCCMuQXjzAXoXCPAgyNBLqqULPA5g5XjRUu4dNqNZsxJKcPT01_ML1zIr1B0I8BDTbq82hV3Mvqso5Hlm76K5CPEgnHcvfzZ8k7BOFWK80X3lj05K-D6L_v8hrEFycTg4XbgI8SAnrXkFKwS4x7MdIsXJQo-qLkiLuBbi-xzODSbqpMoCHgjwICQdcKjYrbbygc837p3K_VqllUJia4cTBBIllJ1aFLTdCPEEazdTofAIctmR0DprFoIAg9_jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ_AIm5qy0_W8qDgI8BAcBJYefeFyYhXgJrqa0uhsCPAgPpVrcNh49Aqeo41RPEK__fhyDS7zB7f3_mbFNYhNhysI8SBcTUpta7NT6UTZw-wjpBKME30tYEC2ZM9679J7X4y1JQjwIAyKbB7kBqTzd9hZjHn0uvt4LQ4E5o5nWikb1FJ1ywaRCPEEazdTovAIVXFVbbL3OkYAg9_jDS75DI4sK2h0dHBzOi8vYm9iLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc"
+    ]
+  },
+  "log": {
+    "leaf_index": "3951",
+    "tree_size": "3952",
+    "proof": [
+      "7fe461eb749a5703961ec6434173514d96c9d039367c2f504ba56cac4b378cd6",
+      "b0ae6f2cb07e8ae1128163fbb270a8dbe2901a65f52163d9cebf4709a25fdbef",
+      "b92be20645b0317849d406a62c5bac699317e11ed7c6033035781c9854092ad7",
+      "8b2241dcf14266aa2c0005be3963cc012bc650a22cf5be461546c66355a59199",
+      "5132303b098180597c264e32ec3c6653bfa8d988bf28ef5dd994918b0fccc27f",
+      "d6ca30491e4f20c3702a551f786ea4145ae6f1155ae87089ec60126e5a46c817",
+      "bf31f36d7d7344b6610bdc7c359eca8e53ecc677edbb4a17cccf22a624bbf9af",
+      "e55158332fc5066d8199fad50d3929c561e805c1a4826619f59cd2254d322eb8",
+      "af34d80d0065c0ab502282775e865492e2cb49c9493f4594d63ba5577922854a",
+      "3c578dccc15502c5f3efe228cadc99fee76ab536ed01f66b14d316fdcc157429"
+    ],
+    "checkpoint": "pubphys.com/log/v1\n3952\nWzz1fRgoKlHppQbIRVfp8rXl4MtUEUcU5CT9e7VxsG4=\n\n— pubphys.com/log/v1 JFPwIEleE+ZyGUiJomJobUFRSWIToQer3b9bT162yndZjdo8odkBMGpOjSjn/i8tBvi5tpHZHM/T5yvubJO2MVmvJgM=\n",
+    "promise": null
+  },
+  "orcid_key_evidence": [],
+  "attesting": null
+}
